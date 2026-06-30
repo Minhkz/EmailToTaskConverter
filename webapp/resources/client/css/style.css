@@ -1,0 +1,29 @@
+body {
+    background-color: #f8f9fa;
+}
+
+h1 {
+    font-weight: 700;
+}
+
+#syncBtn {
+    font-size: 18px;
+    padding: 10px 25px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+#syncBtn:hover {
+    background-color: #0a58ca;
+    transform: scale(1.05);
+}
+
+.card {
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
